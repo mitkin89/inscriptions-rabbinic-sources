@@ -1,5 +1,7 @@
 # Inschriften und rabbinische Quellen
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25211271.svg)](https://doi.org/10.5281/zenodo.25211271)
+
 *English: [README.md](README.md)*
 
 Welche Stellen aus Mischna, Tosefta, Talmud, Midrasch, Bibel, Josephus, Philo und Qumran nennen die Editionen jüdischer

@@ -1,5 +1,7 @@
 # Inscriptions and rabbinic sources
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25211271.svg)](https://doi.org/10.5281/zenodo.25211271)
+
 *Deutsch: [README.de.md](README.de.md)*
 
 Which passages from Mishnah, Tosefta, Talmud, Midrash, the Bible, Josephus, Philo and Qumran do the editions of Jewish
