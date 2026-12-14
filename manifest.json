@@ -1,0 +1,14 @@
+{
+ "files": {
+  "inscriptions.json": "b38177f61c5933244b3135511f6a53453e24e6bcea7cf45e6b4cd197001b805d",
+  "inscriptions.tsv": "6113f423a3d2918f68f52cf427ebd79dc56fd27f9fffc4cbe753f526adf84cca",
+  "online-sources.json": "d1d1b821b9c3731a1c14b60ff387943f90dd249f0ba609a10006614726418d2e",
+  "references.json": "da591bfdb6fde4f3d2e7d23fc80ab6ec83fbf055019dbc8c39dd27f045164bb1",
+  "references.tsv": "8b24f1b006751998776b1695d1e2bddd17583d046ecfc5cbe707d0d7186d1fe1"
+ },
+ "counts": {
+  "inscriptions_and_sections": 634,
+  "references": 2623,
+  "rabbinic_references": 508
+ }
+}

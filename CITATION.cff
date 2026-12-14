@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below, together with the editions of the inscriptions."
+type: dataset
+title: "Inscriptions and rabbinic sources: passages cited in the editions of Jewish inscriptions and papyri"
+authors:
+  - family-names: Itkin
+    given-names: Igor Mendel
+version: "1.0.0"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+repository-code: "https://github.com/mitkin89/inscriptions-rabbinic-sources"
+keywords: [epigraphy, Jewish inscriptions, papyri, rabbinic literature, Mishnah, Talmud, Midrash, CIIP, CPJ, IJO, JIGRE, JIWE]
+references:
+  - type: book
+    title: "Corpus Inscriptionum Iudaeae/Palaestinae I–VI"
+    authors: [{name: "Cotton, Hannah M."}, {name: "Ameling, Walter"}]
+    publisher: {name: "De Gruyter"}
+  - type: book
+    title: "Jewish Inscriptions of Graeco-Roman Egypt"
+    authors: [{family-names: Horbury, given-names: William}, {family-names: Noy, given-names: David}]
+    publisher: {name: "Cambridge University Press"}
+    year: 1992
+  - type: book
+    title: "Corpus Papyrorum Judaicarum I–IV"
+    authors: [{family-names: Tcherikover, given-names: Victor A.}, {family-names: Fuks, given-names: Alexander}, {family-names: Hacham, given-names: Noah}, {family-names: Ilan, given-names: Tal}]
+  - type: book
+    title: "Inscriptiones Judaicae Orientis"
+    authors: [{family-names: Ameling, given-names: Walter}, {family-names: Noy, given-names: David}, {family-names: Bloedhorn, given-names: Hanswulf}]
+    publisher: {name: "Mohr Siebeck"}
+  - type: book
+    title: "Jewish Inscriptions of Western Europe I–II"
+    authors: [{family-names: Noy, given-names: David}]
+    publisher: {name: "Cambridge University Press"}
+  - type: book
+    title: "Halakhah in Light of Epigraphy"
+    authors: [{family-names: Baumgarten, given-names: Albert I.}, {family-names: Eshel, given-names: Hanan}, {family-names: Katzoff, given-names: Ranon}, {family-names: Tzoref, given-names: Shani}]
+    publisher: {name: "Vandenhoeck & Ruprecht"}
+    year: 2011

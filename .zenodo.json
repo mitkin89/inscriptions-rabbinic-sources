@@ -1,0 +1,12 @@
+{
+  "title": "Inscriptions and rabbinic sources: passages cited in the editions of Jewish inscriptions and papyri",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "description": "2,623 citations of rabbinic, biblical and other ancient Jewish literature (508 rabbinic: Mishnah, Tosefta, Bavli, Yerushalmi, Midrash) that the editions of Jewish inscriptions and papyri themselves give, at 634 inscriptions, papyri and site introductions: Corpus Inscriptionum Iudaeae/Palaestinae I–VI, Inscriptiones Judaicae Orientis II–III, Corpus Papyrorum Judaicarum I–IV, Jewish Inscriptions of Graeco-Roman Egypt, Jewish Inscriptions of Western Europe and Halakhah in Light of Epigraphy. Each citation keeps the reference as printed and the page, with a normalized Sefaria reference; inscriptions carry site, date, coordinates and a short topic in German and English. Bibliographic facts only, no texts, translations or commentary from the editions. Prepared for the Safran library (https://github.com/mitkin89/Safran).",
+  "creators": [{ "name": "Itkin, Igor Mendel" }],
+  "license": "cc-by-4.0",
+  "keywords": ["epigraphy", "Jewish inscriptions", "papyri", "rabbinic literature", "Mishnah", "Talmud", "Midrash", "CIIP", "CPJ", "IJO"],
+  "related_identifiers": [
+    { "identifier": "https://github.com/mitkin89/Safran", "relation": "isSupplementTo", "scheme": "url" }
+  ]
+}
